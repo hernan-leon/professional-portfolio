@@ -38,7 +38,7 @@ export interface Experience {
   description: string;
   achievements: string[];
   technologies?: string[];
-  type: 'full-time' | 'contract' | 'freelance';
+  type: 'full-time' | 'contract' | 'freelance' | 'internship';
 }
 
 export interface Education {

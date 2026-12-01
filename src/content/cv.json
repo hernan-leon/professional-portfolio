@@ -84,8 +84,8 @@
       "type": "freelance"
     },
     {
-      "id": "exp-1",
-      "company": "MCON Group",
+      "id": "exp-po",
+      "company": "CRM Factory (now MCON Group)",
       "position": "Product Owner – CARDESS.ENGAGE",
       "location": "Germany",
       "startDate": "2020-01",
@@ -114,96 +114,116 @@
       "type": "full-time"
     },
     {
-      "id": "exp-2",
-      "company": "MCON Group",
-      "position": "Associate Director – Business Intelligence Team",
-      "location": "Beijing & Shanghai, China",
-      "startDate": "2015-01",
+      "id": "exp-ad-shanghai",
+      "company": "CRM Factory (now MCON Group)",
+      "position": "Associate Director – Business Intelligence",
+      "location": "Shanghai, China",
+      "startDate": "2017-11",
       "endDate": "2019-12",
-      "description": "Architect and Technical Leader for CONNECT project fulfilling IFRS9 regulations for Volkswagen Finance China and Mexico, managing teams across 5 international offices.",
+      "description": "Architect and technical lead for CONNECT, the data warehouse built to satisfy IFRS9 for Volkswagen Financial Services in China and Mexico.",
       "achievements": [
-        "Architected and led implementation of DWH landscapes for Volkswagen Finance China and Volkswagen Finance Mexico for IFRS9 compliance",
-        "Led team of 20 people across 5 offices: Beijing, Shanghai (China), Munich (Germany), Casablanca (Morocco), Puebla (Mexico)",
-        "Designed DWH architecture involving 10+ business areas with 60+ business objects and ~200 million transaction records",
-        "Implemented communication and handover methodology leveraging different time zones across offices",
-        "Designed and implemented Contract Default prediction using AWS Machine Learning (binary classification model)",
-        "Delivered multiple Business Intelligence solutions for BMW, Porsche, Volkswagen, Daimler across multiple countries",
-        "Designed pilot data platform using Azure Databricks for telemetry data from test vehicles",
-        "Developed data pipelines using Databricks notebooks and Delta Lake with Azure Blob Storage"
+        "Architected and led the data warehouse for Volkswagen Financial Services China and Mexico, built to satisfy IFRS9",
+        "Led a team of 20 across five offices: Beijing, Shanghai, Munich, Casablanca and Puebla",
+        "Designed an architecture spanning ten business areas, sixty business objects and ~200 million transaction records",
+        "Drew source data from SAP ECC, SAP CRM and SAP BusinessObjects",
+        "Implemented a handover method that turned the time-zone spread between offices into an advantage",
+        "Designed and implemented contract-default prediction as a binary classification model on AWS"
       ],
       "technologies": [
-        "AWS Machine Learning",
-        "Azure Databricks",
-        "Delta Lake",
-        "Azure Blob Storage",
-        "Power BI",
-        "SQL",
+        "SQL Server",
+        "SSIS",
+        "SAP ECC",
+        "SAP CRM",
+        "SAP BusinessObjects",
         "Python",
         "SAS",
+        "AWS Machine Learning",
         "ETL",
         "Data Warehousing"
       ],
       "type": "full-time"
     },
     {
-      "id": "exp-3",
-      "company": "MCON Group",
-      "position": "Senior BI Consultant",
-      "location": "Beijing & Shanghai, China",
-      "startDate": "2012-01",
-      "endDate": "2014-12",
-      "description": "Senior consultant leading CRM and finance system implementations for premium automotive brands in China.",
+      "id": "exp-ad-beijing",
+      "company": "CRM Factory (now MCON Group)",
+      "position": "Associate Director – Business Intelligence",
+      "location": "Beijing, China",
+      "startDate": "2015-02",
+      "endDate": "2017-10",
+      "description": "Led the business intelligence team delivering for premium automotive brands across Asia.",
       "achievements": [
-        "Designed CRM landscape architecture replacing Goldmine with CARMEN system for BMW, leading team of 6 people updating 20+ interfaces",
-        "Worked as senior data engineer in finance system setup for Porsche Holding China",
-        "Designed and implemented interface to centralize finance KPIs from multiple OEMs to Holding entity",
-        "Led data migration of complex accounting legacy system to Microsoft Navision Suite with 100% accuracy",
-        "Advised clients and team members on automotive strategy and CRM topics at all management levels",
-        "Mapped business processes to BI solutions and defined IT architectures"
+        "Delivered business intelligence solutions for BMW, Porsche, Volkswagen and Daimler across several countries",
+        "Designed a pilot data platform on Azure Databricks for telemetry from test vehicles",
+        "Built data pipelines with Databricks notebooks and Delta Lake on Azure Blob Storage",
+        "Advised clients at all management levels on automotive strategy and CRM"
       ],
       "technologies": [
-        "SQL Server",
-        "Microsoft Navision",
-        "CRM Systems",
-        "ETL",
-        "Data Migration",
-        "Business Intelligence"
+        "Azure Databricks",
+        "Delta Lake",
+        "Azure Blob Storage",
+        "Power BI",
+        "SQL",
+        "Python",
+        "ETL"
       ],
       "type": "full-time"
     },
     {
-      "id": "exp-4",
-      "company": "MCON Group",
-      "position": "BI Developer",
-      "location": "Beijing & Shanghai, China",
-      "startDate": "2008-06",
-      "endDate": "2011-12",
-      "description": "BI Developer implementing CRM and DWH solutions for BMW China, supporting exponential business growth.",
+      "id": "exp-senior-dev",
+      "company": "CRM Factory (now MCON Group)",
+      "position": "Senior Developer (BI and Data Engineering)",
+      "location": "Beijing, China",
+      "startDate": "2009-02",
+      "endDate": "2015-02",
+      "description": "One contract role across six years, moving from ETL development into business intelligence and data engineering for BMW and Porsche in China.",
       "achievements": [
-        "Main ETL developer for Goldmine CRM system implementation in BMW China supporting 500+ users",
-        "Developed data migration scripts using SQL Server Integration Packages to centralize CRM data from legacy systems",
-        "Supported BMW's exponential growth from 200 to 400 dealer groups and 50,000 to 150,000 units sold over 3 years",
-        "Implemented and designed DWH landscape and interfaces with multiple 3rd party providers",
-        "Led CRM requirements and standards for all Auto Premium OEM lifestyle shops",
-        "Queried, extracted, processed and prepared sales, marketing and after-sales data for automotive clients"
+        "Main ETL developer for the Goldmine CRM rollout at BMW China, supporting 500+ users",
+        "Supported BMW's growth from 200 to 400 dealer groups, and 50,000 to 150,000 units sold, over three years",
+        "Wrote the SSIS migration scripts that centralised CRM data out of legacy systems",
+        "Implemented the data warehouse landscape and the interfaces to third-party providers",
+        "Designed the CRM landscape replacing Goldmine with CARMEN for BMW, leading six people across 20+ interfaces",
+        "Worked as senior data engineer on the finance system setup for Porsche Holding China",
+        "Designed and implemented the interface centralising finance KPIs from several OEMs into the holding entity",
+        "Led the migration of a complex legacy accounting system to Microsoft Navision with full accuracy",
+        "Mapped business processes to BI solutions and defined the IT architectures behind them"
       ],
       "technologies": [
         "SQL Server",
         "SSIS",
         "Goldmine CRM",
-        "ETL",
-        "Data Warehousing",
+        "CARMEN",
+        "Microsoft Navision",
         "QlikView",
-        "QlikSense"
+        "QlikSense",
+        "ETL",
+        "Data Warehousing"
       ],
       "type": "full-time"
     },
     {
-      "id": "exp-5",
-      "company": "SCOSSI Ingeniería",
+      "id": "exp-beyondsoft",
+      "company": "Beyondsoft",
       "position": "Software Developer",
+      "location": "Beijing, China",
+      "startDate": "2008-04",
+      "endDate": "2009-02",
+      "description": "First role after relocating from Colombia to China.",
+      "achievements": [
+        "Software development on client projects, joining as an intern"
+      ],
+      "technologies": [
+        "DotNet",
+        "C#",
+        "SQL Server"
+      ],
+      "type": "internship"
+    },
+    {
+      "id": "exp-scossi",
+      "company": "SCOSSI Ingeniería",
+      "position": "Software Engineer",
       "location": "Bogotá, Colombia",
-      "startDate": "2006-10",
+      "startDate": "2006-01",
       "endDate": "2008-03",
       "description": "DotNet developer building security systems and web applications for Colombian enterprises.",
       "achievements": [
@@ -658,27 +678,33 @@
         "scope": "Rolled customer-intelligence products out across a 50-location retail network"
       },
       {
-        "years": "2015–2020",
-        "where": "Beijing, Shanghai",
+        "years": "2017–2019",
+        "where": "Shanghai",
         "role": "Associate Director, Business Intelligence",
-        "scope": "IFRS9 regulatory warehouse for Volkswagen Financial Services, 20 people in five offices"
+        "scope": "IFRS9 regulatory warehouse for Volkswagen Financial Services China and Mexico, 20 people in five offices"
       },
       {
-        "years": "2012–2015",
-        "where": "Beijing, Shanghai",
-        "role": "Senior BI Consultant",
-        "scope": "BMW's CRM landscape, Porsche Holding's group finance reporting"
-      },
-      {
-        "years": "2008–2012",
+        "years": "2015–2017",
         "where": "Beijing",
-        "role": "BI Developer",
-        "scope": "BMW China CRM and warehouse, 500 users, retail network doubled to 400 partners"
+        "role": "Associate Director, Business Intelligence",
+        "scope": "Business intelligence for BMW, Porsche, Volkswagen and Daimler; a telemetry platform pilot on Azure Databricks"
+      },
+      {
+        "years": "2009–2015",
+        "where": "Beijing",
+        "role": "Senior Developer, BI and Data Engineering",
+        "scope": "BMW China's CRM and warehouse, 500 users, retail network doubled to 400 partners; Porsche Holding's group finance reporting"
+      },
+      {
+        "years": "2008–2009",
+        "where": "Beijing",
+        "role": "Software Developer",
+        "scope": "Beyondsoft, the first role after moving from Colombia to China"
       },
       {
         "years": "2006–2008",
         "where": "Bogotá",
-        "role": "Software Developer",
+        "role": "Software Engineer",
         "scope": "Event-driven security systems for British Petroleum's oil fields"
       }
     ],
