@@ -11,7 +11,7 @@
 import { getCVData } from '../../lib/cv';
 
 const cvData = getCVData();
-const { name, title, photo } = cvData.personal;
+const { name, title, affiliation, photo } = cvData.personal;
 const { displayTitle, places, timeline } = cvData.home;
 ---
 
@@ -20,7 +20,7 @@ const { displayTitle, places, timeline } = cvData.home;
     <div class="hero-top">
       <div class="hero-text">
         <h1 class="hero-title">{displayTitle}</h1>
-        <p class="hero-role">{title}, MCON Group</p>
+        <p class="hero-role">{title}, {affiliation}</p>
         <p class="hero-places">{places}</p>
       </div>
 

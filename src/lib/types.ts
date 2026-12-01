@@ -3,6 +3,7 @@
 export interface Personal {
   name: string;
   title: string;
+  affiliation: string;
   headline: string;
   summary: string;
   email: string;

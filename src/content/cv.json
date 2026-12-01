@@ -8,7 +8,8 @@
     "location": "Germany",
     "linkedIn": "https://linkedin.com/in/hernan-leon/",
     "github": "https://github.com/hernanleon",
-    "photo": "/hernan-leon-venice-2026.jpg"
+    "photo": "/hernan-leon-venice-2026.jpg",
+    "affiliation": "independent since 2022"
   },
   "international": {
     "headline": "Global Experience Across Four Countries",
@@ -51,13 +52,45 @@
   ],
   "experience": [
     {
+      "id": "exp-0",
+      "company": "Self-employed",
+      "position": "Data Engineering Consultant",
+      "location": "Munich, Germany",
+      "startDate": "2022-04",
+      "endDate": null,
+      "description": "Left full-time employment in March 2022 and have worked since as a self-employed consultant, owning a customer-intelligence platform's product, its architecture, its rollout and the AWS estate underneath it.",
+      "achievements": [
+        "Designed and delivered the retail dispatch path for BMW North America, rebuilding a lead as the STAR XML a retailer's own CRM expects, from staging through to production",
+        "Built the lead-scoring API that reads a buyer's budget, authority, need and timing, and selects its scoring model per request",
+        "Architected the AWS estate: three accounts, a Kubernetes cluster per environment with Karpenter scaling, ArgoCD deploying from a GitOps repository whose secrets are sealed with SOPS and KMS, all described in Terraform",
+        "Hardened the platform: fixed WAF rules silently returning 403 on legitimate binary uploads and HTML template fields, put API documentation behind constant-time credential checks, scoped the content-security policy, and built SSM-based log retrieval needing no SSH access",
+        "Built an offline evaluation harness that scores production chatbot conversations with RAGAS and writes the scores back to Langfuse, adding no latency to live traffic",
+        "Run the work with Claude Code agents across fourteen repositories, each with written project context, database and log access, and hooks blocking production writes without approval — 229 commits across ten codebases in ten months"
+      ],
+      "technologies": [
+        "AWS EKS",
+        "Terraform",
+        "ArgoCD",
+        "Karpenter",
+        "AWS WAF",
+        "Python",
+        ".NET",
+        "SQL Server",
+        "Machine Learning",
+        "RAGAS",
+        "Langfuse",
+        "Claude Code"
+      ],
+      "type": "freelance"
+    },
+    {
       "id": "exp-1",
       "company": "MCON Group",
       "position": "Product Owner – CARDESS.ENGAGE",
       "location": "Germany",
       "startDate": "2020-01",
-      "endDate": null,
-      "description": "Leading the CARDESS portfolio implementation for large and medium dealer groups in Germany, managing data science teams across multiple countries.",
+      "endDate": "2022-03",
+      "description": "Owned the CARDESS portfolio rollout for large and medium dealer groups in Germany, managing data science teams across multiple countries.",
       "achievements": [
         "Led implementation and rollout of ENGAGE in 25 major automotive dealers with 50 locations across Germany",
         "Generate ~300 leads per month in average per location by mining customer's own customer base",
@@ -613,10 +646,16 @@
     "figuresAside": "And lately, 229 commits across ten codebases in ten months, with agent support written into fourteen repositories.",
     "careerRows": [
       {
-        "years": "2020–",
+        "years": "2022–",
+        "where": "Munich",
+        "role": "Data Engineering Consultant",
+        "scope": "Self-employed. Product ownership, architecture, rollout and the AWS estate behind a customer-intelligence platform"
+      },
+      {
+        "years": "2020–2022",
         "where": "Munich",
         "role": "Product Owner, CARDESS",
-        "scope": "Customer-intelligence products across a 50-location retail network"
+        "scope": "Rolled customer-intelligence products out across a 50-location retail network"
       },
       {
         "years": "2015–2020",
