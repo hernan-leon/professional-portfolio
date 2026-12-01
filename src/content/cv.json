@@ -54,7 +54,7 @@
     {
       "id": "exp-0",
       "company": "Self-employed",
-      "position": "Data Engineering Consultant",
+      "position": "Data Engineering and IT Consultant",
       "location": "Munich, Germany",
       "startDate": "2022-04",
       "endDate": null,
@@ -668,7 +668,7 @@
       {
         "years": "2022–",
         "where": "Munich",
-        "role": "Data Engineering Consultant",
+        "role": "Data Engineering and IT Consultant",
         "scope": "Self-employed. Product ownership, architecture, rollout and the AWS estate behind a customer-intelligence platform"
       },
       {
